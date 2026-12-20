@@ -1,0 +1,9 @@
+# ocdash - opencode Session Dashboard
+#
+# No Python packages required — uses only the standard library.
+# However, tkinter (usually bundled with Python) must be available.
+#
+# On Debian/Ubuntu, install:   sudo apt install python3-tk
+# On Fedora:                   sudo dnf install python3-tkinter
+# On Arch:                     sudo pacman -S tk
+# On openSUSE:                 sudo zypper install python3-tk
